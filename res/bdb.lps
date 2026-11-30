@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="bdb.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="909"/>
+        <CursorPos X="39" Y="912"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="28">
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="14" Column="100"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="422" Column="93" TopLine="413"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="5" Column="26"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="6"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="875" Column="32" TopLine="852"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="871" Column="48" TopLine="852"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="793" Column="112" TopLine="782"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="4" Column="17"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="16" Column="25"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="323" TopLine="305"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="122" Column="30" TopLine="105"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="459" Column="35" TopLine="449"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="694" TopLine="676"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="105" Column="38" TopLine="105"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="324" Column="27" TopLine="304"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="898" TopLine="877"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="710" Column="15" TopLine="699"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="154" Column="35" TopLine="142"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="156" Column="22" TopLine="144"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="128" Column="21" TopLine="116"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="714" TopLine="692"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="1004" Column="75" TopLine="990"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="150" Column="100" TopLine="142"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="1155" Column="21" TopLine="1135"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="933" Column="34" TopLine="922"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="1159" TopLine="1149"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="932" Column="52" TopLine="920"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="936" Column="48" TopLine="920"/>
+      </Position>
+      <Position>
+        <Filename Value="bdb.lpr"/>
+        <Caret Line="932" Column="11" TopLine="920"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

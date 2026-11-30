@@ -1,0 +1,7 @@
+#Inno Setup
+*.iss
+Output/
+
+#Backup
+ver/
+res/backup
