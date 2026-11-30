@@ -1,4 +1,5 @@
-<img width="252" height="38" alt="example" src="https://github.com/user-attachments/assets/a6eaacc2-338b-409f-a2c7-81de5bf8e3b8" />
+<img width="252" height="38" alt="example" src="https://github.com/user-attachments/assets/64305aee-338e-45b7-a675-3c639df0df8e" />
+
 
 Battery Deskband
 ---
